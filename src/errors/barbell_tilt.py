@@ -16,9 +16,6 @@ def check_barbell_tilt(body):
     # differenza in pixel fra i polsi sull'asse x
     wrist_delta_x = abs(left_wrist.x - right_wrist.x)
 
-    if wrist_delta_x == 0:
-        return False
-
     # calcolo la soglia in base
     # alla distanza orizzontale fra i polsi
     threshold = wrist_delta_x * BARBELL_TILT_THRESHOLD_RATIO
